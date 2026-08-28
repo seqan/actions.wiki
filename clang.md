@@ -3,7 +3,7 @@
 # Clang 23
 <details><summary>Manually Installed Packages</summary>
 
-<!-- CONTENT:START (./clang-22/manually_installed_packages.version) -->
+<!-- CONTENT:START (./clang-23/manually_installed_packages.version) -->
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -41,7 +41,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 <details><summary>All Installed Packages</summary>
 
-<!-- CONTENT:START (./clang-22/installed_packages.version) -->
+<!-- CONTENT:START (./clang-23/installed_packages.version) -->
 Package | Version
 --- | ---
 apt | 3.3.3
