@@ -8,9 +8,9 @@ Package | Version
 --- | ---
 ca-certificates | 20260816
 ccache | 4.13.6-1
-clang-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-clang-format-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-clang-tidy-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
+clang-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+clang-format-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+clang-tidy-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
 cmake | 4.3.4-1
 curl | 8.22.0\~rc3-1
 gcovr | 7.2+really-2
@@ -20,15 +20,15 @@ gpg | 2.4.9-7+b1
 gpg-agent | 2.4.9-7+b1
 intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
-libc++-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libc++abi-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
+libc++-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+libc++abi-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
 libc6-i386 | 2.43-4
-libclang-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libclang-rt-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libomp-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-lld-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-llvm-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-llvm-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
+libclang-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+libclang-rt-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+libomp-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+lld-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+llvm-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+llvm-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
 make | 4.4.1-3
 ninja-build | 1.13.2-1
 patch | 2.8-2
@@ -54,10 +54,10 @@ binutils-x86-64-linux-gnu | 2.47-2
 bsdutils | 1:2.42.2-3
 ca-certificates | 20260816
 ccache | 4.13.6-1
-clang-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-clang-format-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-clang-tidy-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-clang-tools-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
+clang-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+clang-format-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+clang-tidy-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+clang-tools-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
 cmake | 4.3.4-1
 coreutils | 9.10-1
 curl | 8.22.0\~rc3-1
@@ -99,10 +99,10 @@ libbrotli1 | 1.2.0-4
 libbsd0 | 0.12.2-3
 libbz2-1.0 | 1.0.8-6+b2
 libbz2-dev | 1.0.8-6+b2
-libc++-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libc++1 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libc++abi-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libc++abi1 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
+libc++-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+libc++1 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+libc++abi-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+libc++abi1 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
 libc-bin | 2.43-4
 libc-dev-bin | 2.43-4
 libc-gconv-modules-extra | 2.43-4
@@ -110,11 +110,11 @@ libc6 | 2.43-4
 libc6-dev | 2.43-4
 libc6-i386 | 2.43-4
 libcap-ng0 | 0.9.3-1+b1
-libclang-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libclang-common-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libclang-cpp22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libclang-rt-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libclang1-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
+libclang-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+libclang-common-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+libclang-cpp23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+libclang-rt-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+libclang1-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
 libcom-err2 | 1.47.4-1+b1
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47-2
@@ -155,7 +155,7 @@ libkrb5-3 | 1.22.1-3
 libkrb5support0 | 1.22.1-3
 libksba8 | 1.8.1-1
 libldap2 | 2.6.14+dfsg-2
-libllvm22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
+libllvm23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
 liblsan0 | 16.2.0-1
 liblz4-1 | 1.10.0-10
 liblzma-dev | 5.8.3-1
@@ -174,8 +174,8 @@ libngtcp2-crypto-ossl0 | 1.24.0-1
 libnpth0t64 | 1.8-3+b2
 libobjc-16-dev | 16.2.0-1
 libobjc4 | 16.2.0-1
-libomp-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libomp5 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
+libomp-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+libomp5 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
 libonig5 | 6.9.10-1+b1
 libp11-kit0 | 0.26.5-1
 libpam-modules | 1.7.0-8
@@ -226,12 +226,12 @@ libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
 linux-libc-dev | 7.1.10-1
-lld-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-llvm-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-llvm-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-llvm-22-linker-tools | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-llvm-22-runtime | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-llvm-22-tools | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
+lld-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+llvm-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+llvm-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+llvm-23-linker-tools | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+llvm-23-runtime | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
+llvm-23-tools | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
 login | 1:4.16.0-2+really2.42.2-3
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -1132,6 +1132,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-19/manually_installed_packages.version) -->
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1170,6 +1171,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-19/installed_packages.version) -->
+
 
 
 Package | Version
@@ -1422,6 +1424,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-18/manually_installed_packages.version) -->
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1460,6 +1463,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-18/installed_packages.version) -->
+
 
 
 Package | Version
@@ -1709,6 +1713,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-17/manually_installed_packages.version) -->
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1747,6 +1752,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-17/installed_packages.version) -->
+
 
 
 Package | Version
@@ -1994,6 +2000,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-16/manually_installed_packages.version) -->
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -2032,6 +2039,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-16/installed_packages.version) -->
+
 
 
 Package | Version
@@ -2281,6 +2289,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-15/manually_installed_packages.version) -->
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -2319,6 +2328,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-15/installed_packages.version) -->
+
 
 
 Package | Version
