@@ -225,7 +225,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.1.10-1
+linux-libc-dev | 7.1.12-1
 lld-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
 llvm-23 | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
 llvm-23-dev | 1:23.1.0\~++20260818083622+55feb0a3b6b7-1\~exp1\~20260818083633.50
@@ -504,7 +504,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.1.10-1
+linux-libc-dev | 7.1.12-1
 lld-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 llvm-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 llvm-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
@@ -786,7 +786,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.1.10-1
+linux-libc-dev | 7.1.12-1
 lld-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 llvm-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 llvm-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
@@ -1071,7 +1071,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.1.10-1
+linux-libc-dev | 7.1.12-1
 lld-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -1133,6 +1133,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1171,6 +1172,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-19/installed_packages.version) -->
+
 
 
 
@@ -1425,6 +1427,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1463,6 +1466,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-18/installed_packages.version) -->
+
 
 
 
@@ -1714,6 +1718,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1752,6 +1757,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-17/installed_packages.version) -->
+
 
 
 
@@ -2001,6 +2007,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -2039,6 +2046,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-16/installed_packages.version) -->
+
 
 
 
@@ -2290,6 +2298,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -2328,6 +2337,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-15/installed_packages.version) -->
+
 
 
 
