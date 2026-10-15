@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20260816
 ccache | 4.14.1-1+b1
 cmake | 4.3.4-1
-curl | 8.23.0\~rc3-1
+curl | 8.23.0-1
 gcovr | 8.6-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
@@ -52,7 +52,7 @@ cpp | 4:16.1.0-3
 cpp-16 | 16.2.0-3
 cpp-16-x86-64-linux-gnu | 16.2.0-3
 cpp-x86-64-linux-gnu | 4:16.1.0-3
-curl | 8.23.0\~rc3-1
+curl | 8.23.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -138,8 +138,8 @@ libcom-err2 | 1.47.4-1+b2
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47-6
 libctf0 | 2.47-6
-libcurl4-gnutls | 8.23.0\~rc3-1
-libcurl4t64 | 8.23.0\~rc3-1
+libcurl4-gnutls | 8.23.0-1
+libcurl4t64 | 8.23.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 liberror-perl | 0.17030-1
@@ -227,13 +227,13 @@ libubsan1 | 16.2.0-3
 libudev1 | 262-1
 libunistring5 | 1.4.2-1
 libuuid1 | 2.42.4-1
-libuv1t64 | 1.52.1-4
+libuv1t64 | 1.53.0-1
 libxml2-16 | 2.15.4+dfsg-1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.9-1
+linux-libc-dev | 7.2.10-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.2-2
 make | 4.4.1-3

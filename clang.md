@@ -12,7 +12,7 @@ clang-23 | 1:23.1.2\~++20260916012544+21a77e7bb6bf-1\~exp1\~20260916132652.77
 clang-format-23 | 1:23.1.2\~++20260916012544+21a77e7bb6bf-1\~exp1\~20260916132652.77
 clang-tidy-23 | 1:23.1.2\~++20260916012544+21a77e7bb6bf-1\~exp1\~20260916132652.77
 cmake | 4.3.4-1
-curl | 8.23.0\~rc3-1
+curl | 8.23.0-1
 gcovr | 8.6-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
@@ -60,7 +60,7 @@ clang-tidy-23 | 1:23.1.2\~++20260916012544+21a77e7bb6bf-1\~exp1\~20260916132652.
 clang-tools-23 | 1:23.1.2\~++20260916012544+21a77e7bb6bf-1\~exp1\~20260916132652.77
 cmake | 4.3.4-1
 coreutils | 9.10-1
-curl | 8.23.0\~rc3-1
+curl | 8.23.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -120,8 +120,8 @@ libcom-err2 | 1.47.4-1+b2
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47-6
 libctf0 | 2.47-6
-libcurl4-gnutls | 8.23.0\~rc3-1
-libcurl4t64 | 8.23.0\~rc3-1
+libcurl4-gnutls | 8.23.0-1
+libcurl4t64 | 8.23.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -217,7 +217,7 @@ libubsan1 | 16.2.0-3
 libudev1 | 262-1
 libunistring5 | 1.4.2-1
 libuuid1 | 2.42.4-1
-libuv1t64 | 1.52.1-4
+libuv1t64 | 1.53.0-1
 libxml2-16 | 2.15.4+dfsg-1
 libxml2-dev | 2.15.4+dfsg-1
 libxslt1.1 | 1.1.45-0.1
@@ -226,7 +226,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.9-1
+linux-libc-dev | 7.2.10-1
 lld-23 | 1:23.1.2\~++20260916012544+21a77e7bb6bf-1\~exp1\~20260916132652.77
 llvm-23 | 1:23.1.2\~++20260916012544+21a77e7bb6bf-1\~exp1\~20260916132652.77
 llvm-23-dev | 1:23.1.2\~++20260916012544+21a77e7bb6bf-1\~exp1\~20260916132652.77
@@ -292,7 +292,7 @@ clang-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 clang-format-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 clang-tidy-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 cmake | 4.3.4-1
-curl | 8.23.0\~rc3-1
+curl | 8.23.0-1
 gcovr | 8.6-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
@@ -340,7 +340,7 @@ clang-tidy-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.
 clang-tools-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 cmake | 4.3.4-1
 coreutils | 9.10-1
-curl | 8.23.0\~rc3-1
+curl | 8.23.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -400,8 +400,8 @@ libcom-err2 | 1.47.4-1+b2
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47-6
 libctf0 | 2.47-6
-libcurl4-gnutls | 8.23.0\~rc3-1
-libcurl4t64 | 8.23.0\~rc3-1
+libcurl4-gnutls | 8.23.0-1
+libcurl4t64 | 8.23.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -497,7 +497,7 @@ libubsan1 | 16.2.0-3
 libudev1 | 262-1
 libunistring5 | 1.4.2-1
 libuuid1 | 2.42.4-1
-libuv1t64 | 1.52.1-4
+libuv1t64 | 1.53.0-1
 libxml2-16 | 2.15.4+dfsg-1
 libxml2-dev | 2.15.4+dfsg-1
 libxslt1.1 | 1.1.45-0.1
@@ -506,7 +506,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.9-1
+linux-libc-dev | 7.2.10-1
 lld-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 llvm-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 llvm-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
@@ -572,7 +572,7 @@ clang-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 clang-format-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 clang-tidy-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 cmake | 4.3.4-1
-curl | 8.23.0\~rc3-1
+curl | 8.23.0-1
 gcovr | 8.6-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
@@ -620,7 +620,7 @@ clang-tidy-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.
 clang-tools-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 cmake | 4.3.4-1
 coreutils | 9.10-1
-curl | 8.23.0\~rc3-1
+curl | 8.23.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -681,8 +681,8 @@ libcom-err2 | 1.47.4-1+b2
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47-6
 libctf0 | 2.47-6
-libcurl4-gnutls | 8.23.0\~rc3-1
-libcurl4t64 | 8.23.0\~rc3-1
+libcurl4-gnutls | 8.23.0-1
+libcurl4t64 | 8.23.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -780,7 +780,7 @@ libubsan1 | 16.2.0-3
 libudev1 | 262-1
 libunistring5 | 1.4.2-1
 libuuid1 | 2.42.4-1
-libuv1t64 | 1.52.1-4
+libuv1t64 | 1.53.0-1
 libxml2-16 | 2.15.4+dfsg-1
 libxml2-dev | 2.15.4+dfsg-1
 libxslt1.1 | 1.1.45-0.1
@@ -789,7 +789,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.9-1
+linux-libc-dev | 7.2.10-1
 lld-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 llvm-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 llvm-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
@@ -855,7 +855,7 @@ clang-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 clang-format-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 clang-tidy-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 cmake | 4.3.4-1
-curl | 8.23.0\~rc3-1
+curl | 8.23.0-1
 gcovr | 8.6-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
@@ -903,7 +903,7 @@ clang-tidy-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.
 clang-tools-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 cmake | 4.3.4-1
 coreutils | 9.10-1
-curl | 8.23.0\~rc3-1
+curl | 8.23.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -964,8 +964,8 @@ libcom-err2 | 1.47.4-1+b2
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47-6
 libctf0 | 2.47-6
-libcurl4-gnutls | 8.23.0\~rc3-1
-libcurl4t64 | 8.23.0\~rc3-1
+libcurl4-gnutls | 8.23.0-1
+libcurl4t64 | 8.23.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -1065,7 +1065,7 @@ libunistring5 | 1.4.2-1
 libunwind | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libunwind-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libuuid1 | 2.42.4-1
-libuv1t64 | 1.52.1-4
+libuv1t64 | 1.53.0-1
 libxml2 | 2.12.7+dfsg+really2.9.14-2.4
 libxml2-16 | 2.15.4+dfsg-1
 libxml2-dev | 2.15.4+dfsg-1
@@ -1075,7 +1075,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.9-1
+linux-libc-dev | 7.2.10-1
 lld-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -1148,6 +1148,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1186,6 +1187,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-19/installed_packages.version) -->
+
 
 
 
@@ -1462,6 +1464,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1500,6 +1503,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-18/installed_packages.version) -->
+
 
 
 
@@ -1773,6 +1777,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1811,6 +1816,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-17/installed_packages.version) -->
+
 
 
 
@@ -2082,6 +2088,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -2120,6 +2127,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-16/installed_packages.version) -->
+
 
 
 
@@ -2393,6 +2401,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -2431,6 +2440,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-15/installed_packages.version) -->
+
 
 
 
