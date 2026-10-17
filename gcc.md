@@ -167,8 +167,8 @@ libpython3.14-stdlib | 3.14.8-1
 libquadmath0 | 16.2.0-3
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-11
-libsasl2-modules-db | 2.1.28+dfsg1-11
+libsasl2-2 | 2.1.28+dfsg1-12
+libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b1
 libselinux1 | 3.11-2.1
 libsemanage-common | 3.11-1
@@ -195,7 +195,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.10-1
+linux-libc-dev | 7.2.11-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.2-2
 make | 4.4.1-3
@@ -411,8 +411,8 @@ libpython3.14-stdlib | 3.14.8-1
 libquadmath0 | 16.2.0-3
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-11
-libsasl2-modules-db | 2.1.28+dfsg1-11
+libsasl2-2 | 2.1.28+dfsg1-12
+libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b1
 libselinux1 | 3.11-2.1
 libsemanage-common | 3.11-1
@@ -439,7 +439,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.10-1
+linux-libc-dev | 7.2.11-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.2-2
 make | 4.4.1-3
@@ -655,8 +655,8 @@ libpython3.14-stdlib | 3.14.8-1
 libquadmath0 | 16.2.0-3
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-11
-libsasl2-modules-db | 2.1.28+dfsg1-11
+libsasl2-2 | 2.1.28+dfsg1-12
+libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b1
 libselinux1 | 3.11-2.1
 libsemanage-common | 3.11-1
@@ -683,7 +683,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.10-1
+linux-libc-dev | 7.2.11-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.2-2
 make | 4.4.1-3
@@ -899,8 +899,8 @@ libpython3.14-stdlib | 3.14.8-1
 libquadmath0 | 16.2.0-3
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-11
-libsasl2-modules-db | 2.1.28+dfsg1-11
+libsasl2-2 | 2.1.28+dfsg1-12
+libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b1
 libselinux1 | 3.11-2.1
 libsemanage-common | 3.11-1
@@ -927,7 +927,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.10-1
+linux-libc-dev | 7.2.11-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.2-2
 make | 4.4.1-3
@@ -1139,8 +1139,8 @@ libpython3.14-stdlib | 3.14.8-1
 libquadmath0 | 16.2.0-3
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-11
-libsasl2-modules-db | 2.1.28+dfsg1-11
+libsasl2-2 | 2.1.28+dfsg1-12
+libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b1
 libselinux1 | 3.11-2.1
 libsemanage-common | 3.11-1
@@ -1167,7 +1167,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.10-1
+linux-libc-dev | 7.2.11-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.2-2
 make | 4.4.1-3
@@ -1379,8 +1379,8 @@ libpython3.14-stdlib | 3.14.8-1
 libquadmath0 | 16.2.0-3
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-11
-libsasl2-modules-db | 2.1.28+dfsg1-11
+libsasl2-2 | 2.1.28+dfsg1-12
+libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b1
 libselinux1 | 3.11-2.1
 libsemanage-common | 3.11-1
@@ -1407,7 +1407,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.10-1
+linux-libc-dev | 7.2.11-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.2-2
 make | 4.4.1-3

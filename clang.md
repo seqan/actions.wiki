@@ -195,8 +195,8 @@ libpython3.14-stdlib | 3.14.8-1
 libquadmath0 | 16.2.0-3
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-11
-libsasl2-modules-db | 2.1.28+dfsg1-11
+libsasl2-2 | 2.1.28+dfsg1-12
+libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b1
 libselinux1 | 3.11-2.1
 libsemanage-common | 3.11-1
@@ -226,7 +226,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.10-1
+linux-libc-dev | 7.2.11-1
 lld-23 | 1:23.1.2\~++20260916012544+21a77e7bb6bf-1\~exp1\~20260916132652.77
 llvm-23 | 1:23.1.2\~++20260916012544+21a77e7bb6bf-1\~exp1\~20260916132652.77
 llvm-23-dev | 1:23.1.2\~++20260916012544+21a77e7bb6bf-1\~exp1\~20260916132652.77
@@ -475,8 +475,8 @@ libpython3.14-stdlib | 3.14.8-1
 libquadmath0 | 16.2.0-3
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-11
-libsasl2-modules-db | 2.1.28+dfsg1-11
+libsasl2-2 | 2.1.28+dfsg1-12
+libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b1
 libselinux1 | 3.11-2.1
 libsemanage-common | 3.11-1
@@ -506,7 +506,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.10-1
+linux-libc-dev | 7.2.11-1
 lld-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 llvm-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 llvm-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
@@ -758,8 +758,8 @@ libpython3.14-stdlib | 3.14.8-1
 libquadmath0 | 16.2.0-3
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-11
-libsasl2-modules-db | 2.1.28+dfsg1-11
+libsasl2-2 | 2.1.28+dfsg1-12
+libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b1
 libselinux1 | 3.11-2.1
 libsemanage-common | 3.11-1
@@ -789,7 +789,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.10-1
+linux-libc-dev | 7.2.11-1
 lld-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 llvm-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 llvm-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
@@ -1041,8 +1041,8 @@ libpython3.14-stdlib | 3.14.8-1
 libquadmath0 | 16.2.0-3
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-11
-libsasl2-modules-db | 2.1.28+dfsg1-11
+libsasl2-2 | 2.1.28+dfsg1-12
+libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b1
 libselinux1 | 3.11-2.1
 libsemanage-common | 3.11-1
@@ -1075,7 +1075,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.10-1
+linux-libc-dev | 7.2.11-1
 lld-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -1149,6 +1149,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1187,6 +1188,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-19/installed_packages.version) -->
+
 
 
 
@@ -1465,6 +1467,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1503,6 +1506,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-18/installed_packages.version) -->
+
 
 
 
@@ -1778,6 +1782,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1816,6 +1821,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-17/installed_packages.version) -->
+
 
 
 
@@ -2089,6 +2095,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -2127,6 +2134,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-16/installed_packages.version) -->
+
 
 
 
@@ -2402,6 +2410,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -2440,6 +2449,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-15/installed_packages.version) -->
+
 
 
 
