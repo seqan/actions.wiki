@@ -7,7 +7,7 @@
 Package | Version
 --- | ---
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 curl | 8.23.0-1
 g++-16 | 16.2.0-3
@@ -43,7 +43,7 @@ binutils-common | 2.47-6
 binutils-x86-64-linux-gnu | 2.47-6
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 coreutils | 9.10-1
 cpp-16 | 16.2.0-3
@@ -250,7 +250,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 Package | Version
 --- | ---
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 curl | 8.23.0-1
 g++-15 | 15.3.0-4
@@ -286,7 +286,7 @@ binutils-common | 2.47-6
 binutils-x86-64-linux-gnu | 2.47-6
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 coreutils | 9.10-1
 cpp-15 | 15.3.0-4
@@ -494,7 +494,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 Package | Version
 --- | ---
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 curl | 8.23.0-1
 g++-14 | 14.4.0-3
@@ -530,7 +530,7 @@ binutils-common | 2.47-6
 binutils-x86-64-linux-gnu | 2.47-6
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 coreutils | 9.10-1
 cpp-14 | 14.4.0-3
@@ -738,7 +738,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 Package | Version
 --- | ---
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 curl | 8.23.0-1
 g++-13 | 13.5.0-3
@@ -774,7 +774,7 @@ binutils-common | 2.47-6
 binutils-x86-64-linux-gnu | 2.47-6
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 coreutils | 9.10-1
 cpp-13 | 13.5.0-3
@@ -982,7 +982,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 Package | Version
 --- | ---
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 curl | 8.23.0-1
 g++-12 | 12.5.0-11
@@ -1018,7 +1018,7 @@ binutils-common | 2.47-6
 binutils-x86-64-linux-gnu | 2.47-6
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 coreutils | 9.10-1
 cpp-12 | 12.5.0-11
@@ -1222,7 +1222,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 Package | Version
 --- | ---
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 curl | 8.23.0-1
 g++-11 | 11.5.0-13
@@ -1258,7 +1258,7 @@ binutils-common | 2.47-6
 binutils-x86-64-linux-gnu | 2.47-6
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816
-ccache | 4.14.1-1+b1
+ccache | 4.14.2-1
 cmake | 4.3.4-1
 coreutils | 9.10-1
 cpp-11 | 11.5.0-13
