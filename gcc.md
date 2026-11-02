@@ -8,7 +8,7 @@ Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 curl | 8.23.0-1
 g++-16 | 16.2.0-4
 gcovr | 8.7-1
@@ -44,7 +44,7 @@ binutils-x86-64-linux-gnu | 2.47.50.20261021-1
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 coreutils | 9.10-1
 cpp-16 | 16.2.0-4
 cpp-16-x86-64-linux-gnu | 16.2.0-4
@@ -106,7 +106,7 @@ libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
-liberror-perl | 0.17030-1
+liberror-perl | 0.17031-1
 libexpat1 | 2.9.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
@@ -195,7 +195,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.13-1
+linux-libc-dev | 7.2.15-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -251,7 +251,7 @@ Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 curl | 8.23.0-1
 g++-15 | 15.3.0-5
 gcovr | 8.7-1
@@ -287,7 +287,7 @@ binutils-x86-64-linux-gnu | 2.47.50.20261021-1
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 coreutils | 9.10-1
 cpp-15 | 15.3.0-5
 cpp-15-x86-64-linux-gnu | 15.3.0-5
@@ -350,7 +350,7 @@ libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
-liberror-perl | 0.17030-1
+liberror-perl | 0.17031-1
 libexpat1 | 2.9.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
@@ -439,7 +439,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.13-1
+linux-libc-dev | 7.2.15-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -495,7 +495,7 @@ Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 curl | 8.23.0-1
 g++-14 | 14.4.0-3
 gcovr | 8.7-1
@@ -531,7 +531,7 @@ binutils-x86-64-linux-gnu | 2.47.50.20261021-1
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 coreutils | 9.10-1
 cpp-14 | 14.4.0-3
 cpp-14-x86-64-linux-gnu | 14.4.0-3
@@ -594,7 +594,7 @@ libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
-liberror-perl | 0.17030-1
+liberror-perl | 0.17031-1
 libexpat1 | 2.9.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
@@ -683,7 +683,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.13-1
+linux-libc-dev | 7.2.15-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -739,7 +739,7 @@ Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 curl | 8.23.0-1
 g++-13 | 13.5.0-3
 gcovr | 8.7-1
@@ -775,7 +775,7 @@ binutils-x86-64-linux-gnu | 2.47.50.20261021-1
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 coreutils | 9.10-1
 cpp-13 | 13.5.0-3
 cpp-13-x86-64-linux-gnu | 13.5.0-3
@@ -838,7 +838,7 @@ libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
-liberror-perl | 0.17030-1
+liberror-perl | 0.17031-1
 libexpat1 | 2.9.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
@@ -927,7 +927,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.13-1
+linux-libc-dev | 7.2.15-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -983,7 +983,7 @@ Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 curl | 8.23.0-1
 g++-12 | 12.5.0-11
 gcovr | 8.7-1
@@ -1019,7 +1019,7 @@ binutils-x86-64-linux-gnu | 2.47.50.20261021-1
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 coreutils | 9.10-1
 cpp-12 | 12.5.0-11
 curl | 8.23.0-1
@@ -1079,7 +1079,7 @@ libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
-liberror-perl | 0.17030-1
+liberror-perl | 0.17031-1
 libexpat1 | 2.9.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
@@ -1167,7 +1167,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.13-1
+linux-libc-dev | 7.2.15-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -1223,7 +1223,7 @@ Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 curl | 8.23.0-1
 g++-11 | 11.5.0-13
 gcovr | 8.7-1
@@ -1259,7 +1259,7 @@ binutils-x86-64-linux-gnu | 2.47.50.20261021-1
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
-cmake | 4.3.4-1
+cmake | 4.4.5-1
 coreutils | 9.10-1
 cpp-11 | 11.5.0-13
 curl | 8.23.0-1
@@ -1319,7 +1319,7 @@ libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
-liberror-perl | 0.17030-1
+liberror-perl | 0.17031-1
 libexpat1 | 2.9.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
@@ -1407,7 +1407,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.13-1
+linux-libc-dev | 7.2.15-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
