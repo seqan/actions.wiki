@@ -24,7 +24,7 @@ ninja-build | 1.13.2-1
 patch | 2.8.1-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
 </details>
@@ -34,7 +34,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:START (./gcc-16/installed_packages.version) -->
 Package | Version
 --- | ---
-apt | 3.3.4
+apt | 3.3.6
 base-files | 14.2
 base-passwd | 3.6.8
 bash | 5.3-4
@@ -45,7 +45,7 @@ bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
 cmake | 4.4.5-1
-coreutils | 9.10-1
+coreutils | 9.12-0.3
 cpp-16 | 16.2.0-4
 cpp-16-x86-64-linux-gnu | 16.2.0-4
 curl | 8.23.0-1
@@ -75,14 +75,14 @@ init-system-helpers | 1.69+nmu3
 intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
-libapt-pkg7.0 | 3.3.4
+libapt-pkg7.0 | 3.3.6
 libarchive13t64 | 3.8.10-2
 libasan8 | 16.2.0-4
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
 libattr1 | 1:2.6.0-1
 libaudit-common | 1:4.2.1-1
-libaudit1 | 1:4.2.1-1
+libaudit1 | 1:4.2.1-1+b1
 libbinutils | 2.47.50.20261021-1
 libblake3-0 | 1.8.2-1
 libblkid1 | 2.42.4-1
@@ -97,6 +97,7 @@ libc6 | 2.43-7
 libc6-dev | 2.43-7
 libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
+libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
 libcom-err2 | 1.47.4-1+b2
 libcrypt1 | 1:4.5.2+20251210-1
@@ -104,10 +105,10 @@ libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
 libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
-libdb5.3t64 | 5.3.28+dfsg2-11+b1
+libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 liberror-perl | 0.17031-1
-libexpat1 | 2.9.0-1
+libexpat1 | 2.10.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
 libgcc-16-dev | 16.2.0-4
@@ -157,9 +158,9 @@ libpam-modules | 1.7.0-8
 libpam-modules-bin | 1.7.0-8
 libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
-libpcre2-8-0 | 10.48-3.1
+libpcre2-8-0 | 10.49-1
 libperl5.42 | 5.42.3-1
-libproc2-1 | 2:4.0.7-1
+libproc2-1 | 2:4.0.7-1.1
 libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.8-1
 libpython3.14-minimal | 3.14.10-1
@@ -172,11 +173,11 @@ libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b2
 libselinux1 | 3.11-2.1+b1
 libsemanage-common | 3.11-1
-libsemanage2 | 3.11-1+b1
+libsemanage2 | 3.11-1+b2
 libsepol2 | 3.11-1
 libsframe3 | 2.47.50.20261021-1
 libsmartcols1 | 2.42.4-1
-libsqlite3-0 | 3.53.4-2
+libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
 libssl3t64 | 3.6.5-1
 libstdc++-16-dev | 16.2.0-4
@@ -214,7 +215,7 @@ perl | 5.42.3-1
 perl-base | 5.42.3-1
 perl-modules-5.42 | 5.42.3-1
 pinentry-curses | 1.3.3-3
-procps | 2:4.0.7-1
+procps | 2:4.0.7-1.1
 python3 | 3.14.8-1
 python3-argcomplete | 3.7.0-1
 python3-colorlog | 6.12.0-1
@@ -233,11 +234,11 @@ sed | 4.9-3
 sqv | 1.5.0-1
 sysvinit-utils | 3.18-1
 tar | 1.35+dfsg-7
-tzdata | 2026e-1
+tzdata | 2026f-1
 util-linux | 2.42.4-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g | 1:1.3.dfsg+really1.3.2-4
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
@@ -267,7 +268,7 @@ ninja-build | 1.13.2-1
 patch | 2.8.1-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
 </details>
@@ -277,7 +278,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:START (./gcc-15/installed_packages.version) -->
 Package | Version
 --- | ---
-apt | 3.3.4
+apt | 3.3.6
 base-files | 14.2
 base-passwd | 3.6.8
 bash | 5.3-4
@@ -288,7 +289,7 @@ bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
 cmake | 4.4.5-1
-coreutils | 9.10-1
+coreutils | 9.12-0.3
 cpp-15 | 15.3.0-5
 cpp-15-x86-64-linux-gnu | 15.3.0-5
 curl | 8.23.0-1
@@ -319,14 +320,14 @@ init-system-helpers | 1.69+nmu3
 intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
-libapt-pkg7.0 | 3.3.4
+libapt-pkg7.0 | 3.3.6
 libarchive13t64 | 3.8.10-2
 libasan8 | 16.2.0-4
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
 libattr1 | 1:2.6.0-1
 libaudit-common | 1:4.2.1-1
-libaudit1 | 1:4.2.1-1
+libaudit1 | 1:4.2.1-1+b1
 libbinutils | 2.47.50.20261021-1
 libblake3-0 | 1.8.2-1
 libblkid1 | 2.42.4-1
@@ -341,6 +342,7 @@ libc6 | 2.43-7
 libc6-dev | 2.43-7
 libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
+libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
 libcom-err2 | 1.47.4-1+b2
 libcrypt1 | 1:4.5.2+20251210-1
@@ -348,10 +350,10 @@ libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
 libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
-libdb5.3t64 | 5.3.28+dfsg2-11+b1
+libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 liberror-perl | 0.17031-1
-libexpat1 | 2.9.0-1
+libexpat1 | 2.10.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
 libgcc-15-dev | 15.3.0-5
@@ -401,9 +403,9 @@ libpam-modules | 1.7.0-8
 libpam-modules-bin | 1.7.0-8
 libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
-libpcre2-8-0 | 10.48-3.1
+libpcre2-8-0 | 10.49-1
 libperl5.42 | 5.42.3-1
-libproc2-1 | 2:4.0.7-1
+libproc2-1 | 2:4.0.7-1.1
 libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.8-1
 libpython3.14-minimal | 3.14.10-1
@@ -416,11 +418,11 @@ libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b2
 libselinux1 | 3.11-2.1+b1
 libsemanage-common | 3.11-1
-libsemanage2 | 3.11-1+b1
+libsemanage2 | 3.11-1+b2
 libsepol2 | 3.11-1
 libsframe3 | 2.47.50.20261021-1
 libsmartcols1 | 2.42.4-1
-libsqlite3-0 | 3.53.4-2
+libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
 libssl3t64 | 3.6.5-1
 libstdc++-15-dev | 15.3.0-5
@@ -458,7 +460,7 @@ perl | 5.42.3-1
 perl-base | 5.42.3-1
 perl-modules-5.42 | 5.42.3-1
 pinentry-curses | 1.3.3-3
-procps | 2:4.0.7-1
+procps | 2:4.0.7-1.1
 python3 | 3.14.8-1
 python3-argcomplete | 3.7.0-1
 python3-colorlog | 6.12.0-1
@@ -477,11 +479,11 @@ sed | 4.9-3
 sqv | 1.5.0-1
 sysvinit-utils | 3.18-1
 tar | 1.35+dfsg-7
-tzdata | 2026e-1
+tzdata | 2026f-1
 util-linux | 2.42.4-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g | 1:1.3.dfsg+really1.3.2-4
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
@@ -511,7 +513,7 @@ ninja-build | 1.13.2-1
 patch | 2.8.1-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
 </details>
@@ -521,7 +523,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:START (./gcc-14/installed_packages.version) -->
 Package | Version
 --- | ---
-apt | 3.3.4
+apt | 3.3.6
 base-files | 14.2
 base-passwd | 3.6.8
 bash | 5.3-4
@@ -532,7 +534,7 @@ bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
 cmake | 4.4.5-1
-coreutils | 9.10-1
+coreutils | 9.12-0.3
 cpp-14 | 14.4.0-3
 cpp-14-x86-64-linux-gnu | 14.4.0-3
 curl | 8.23.0-1
@@ -563,14 +565,14 @@ init-system-helpers | 1.69+nmu3
 intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
-libapt-pkg7.0 | 3.3.4
+libapt-pkg7.0 | 3.3.6
 libarchive13t64 | 3.8.10-2
 libasan8 | 16.2.0-4
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
 libattr1 | 1:2.6.0-1
 libaudit-common | 1:4.2.1-1
-libaudit1 | 1:4.2.1-1
+libaudit1 | 1:4.2.1-1+b1
 libbinutils | 2.47.50.20261021-1
 libblake3-0 | 1.8.2-1
 libblkid1 | 2.42.4-1
@@ -585,6 +587,7 @@ libc6 | 2.43-7
 libc6-dev | 2.43-7
 libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
+libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
 libcom-err2 | 1.47.4-1+b2
 libcrypt1 | 1:4.5.2+20251210-1
@@ -592,10 +595,10 @@ libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
 libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
-libdb5.3t64 | 5.3.28+dfsg2-11+b1
+libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 liberror-perl | 0.17031-1
-libexpat1 | 2.9.0-1
+libexpat1 | 2.10.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
 libgcc-14-dev | 14.4.0-3
@@ -645,9 +648,9 @@ libpam-modules | 1.7.0-8
 libpam-modules-bin | 1.7.0-8
 libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
-libpcre2-8-0 | 10.48-3.1
+libpcre2-8-0 | 10.49-1
 libperl5.42 | 5.42.3-1
-libproc2-1 | 2:4.0.7-1
+libproc2-1 | 2:4.0.7-1.1
 libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.8-1
 libpython3.14-minimal | 3.14.10-1
@@ -660,11 +663,11 @@ libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b2
 libselinux1 | 3.11-2.1+b1
 libsemanage-common | 3.11-1
-libsemanage2 | 3.11-1+b1
+libsemanage2 | 3.11-1+b2
 libsepol2 | 3.11-1
 libsframe3 | 2.47.50.20261021-1
 libsmartcols1 | 2.42.4-1
-libsqlite3-0 | 3.53.4-2
+libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
 libssl3t64 | 3.6.5-1
 libstdc++-14-dev | 14.4.0-3
@@ -702,7 +705,7 @@ perl | 5.42.3-1
 perl-base | 5.42.3-1
 perl-modules-5.42 | 5.42.3-1
 pinentry-curses | 1.3.3-3
-procps | 2:4.0.7-1
+procps | 2:4.0.7-1.1
 python3 | 3.14.8-1
 python3-argcomplete | 3.7.0-1
 python3-colorlog | 6.12.0-1
@@ -721,11 +724,11 @@ sed | 4.9-3
 sqv | 1.5.0-1
 sysvinit-utils | 3.18-1
 tar | 1.35+dfsg-7
-tzdata | 2026e-1
+tzdata | 2026f-1
 util-linux | 2.42.4-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g | 1:1.3.dfsg+really1.3.2-4
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
@@ -755,7 +758,7 @@ ninja-build | 1.13.2-1
 patch | 2.8.1-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
 </details>
@@ -765,7 +768,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:START (./gcc-13/installed_packages.version) -->
 Package | Version
 --- | ---
-apt | 3.3.4
+apt | 3.3.6
 base-files | 14.2
 base-passwd | 3.6.8
 bash | 5.3-4
@@ -776,7 +779,7 @@ bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
 cmake | 4.4.5-1
-coreutils | 9.10-1
+coreutils | 9.12-0.3
 cpp-13 | 13.5.0-3
 cpp-13-x86-64-linux-gnu | 13.5.0-3
 curl | 8.23.0-1
@@ -807,14 +810,14 @@ init-system-helpers | 1.69+nmu3
 intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
-libapt-pkg7.0 | 3.3.4
+libapt-pkg7.0 | 3.3.6
 libarchive13t64 | 3.8.10-2
 libasan8 | 16.2.0-4
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
 libattr1 | 1:2.6.0-1
 libaudit-common | 1:4.2.1-1
-libaudit1 | 1:4.2.1-1
+libaudit1 | 1:4.2.1-1+b1
 libbinutils | 2.47.50.20261021-1
 libblake3-0 | 1.8.2-1
 libblkid1 | 2.42.4-1
@@ -829,6 +832,7 @@ libc6 | 2.43-7
 libc6-dev | 2.43-7
 libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
+libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
 libcom-err2 | 1.47.4-1+b2
 libcrypt1 | 1:4.5.2+20251210-1
@@ -836,10 +840,10 @@ libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
 libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
-libdb5.3t64 | 5.3.28+dfsg2-11+b1
+libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 liberror-perl | 0.17031-1
-libexpat1 | 2.9.0-1
+libexpat1 | 2.10.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
 libgcc-13-dev | 13.5.0-3
@@ -889,9 +893,9 @@ libpam-modules | 1.7.0-8
 libpam-modules-bin | 1.7.0-8
 libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
-libpcre2-8-0 | 10.48-3.1
+libpcre2-8-0 | 10.49-1
 libperl5.42 | 5.42.3-1
-libproc2-1 | 2:4.0.7-1
+libproc2-1 | 2:4.0.7-1.1
 libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.8-1
 libpython3.14-minimal | 3.14.10-1
@@ -904,11 +908,11 @@ libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b2
 libselinux1 | 3.11-2.1+b1
 libsemanage-common | 3.11-1
-libsemanage2 | 3.11-1+b1
+libsemanage2 | 3.11-1+b2
 libsepol2 | 3.11-1
 libsframe3 | 2.47.50.20261021-1
 libsmartcols1 | 2.42.4-1
-libsqlite3-0 | 3.53.4-2
+libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
 libssl3t64 | 3.6.5-1
 libstdc++-13-dev | 13.5.0-3
@@ -946,7 +950,7 @@ perl | 5.42.3-1
 perl-base | 5.42.3-1
 perl-modules-5.42 | 5.42.3-1
 pinentry-curses | 1.3.3-3
-procps | 2:4.0.7-1
+procps | 2:4.0.7-1.1
 python3 | 3.14.8-1
 python3-argcomplete | 3.7.0-1
 python3-colorlog | 6.12.0-1
@@ -965,11 +969,11 @@ sed | 4.9-3
 sqv | 1.5.0-1
 sysvinit-utils | 3.18-1
 tar | 1.35+dfsg-7
-tzdata | 2026e-1
+tzdata | 2026f-1
 util-linux | 2.42.4-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g | 1:1.3.dfsg+really1.3.2-4
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
@@ -999,7 +1003,7 @@ ninja-build | 1.13.2-1
 patch | 2.8.1-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
 </details>
@@ -1009,7 +1013,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:START (./gcc-12/installed_packages.version) -->
 Package | Version
 --- | ---
-apt | 3.3.4
+apt | 3.3.6
 base-files | 14.2
 base-passwd | 3.6.8
 bash | 5.3-4
@@ -1020,7 +1024,7 @@ bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
 cmake | 4.4.5-1
-coreutils | 9.10-1
+coreutils | 9.12-0.3
 cpp-12 | 12.5.0-11
 curl | 8.23.0-1
 dash | 0.5.12-12
@@ -1048,14 +1052,14 @@ init-system-helpers | 1.69+nmu3
 intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
-libapt-pkg7.0 | 3.3.4
+libapt-pkg7.0 | 3.3.6
 libarchive13t64 | 3.8.10-2
 libasan8 | 16.2.0-4
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
 libattr1 | 1:2.6.0-1
 libaudit-common | 1:4.2.1-1
-libaudit1 | 1:4.2.1-1
+libaudit1 | 1:4.2.1-1+b1
 libbinutils | 2.47.50.20261021-1
 libblake3-0 | 1.8.2-1
 libblkid1 | 2.42.4-1
@@ -1070,6 +1074,7 @@ libc6 | 2.43-7
 libc6-dev | 2.43-7
 libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
+libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
 libcom-err2 | 1.47.4-1+b2
 libcrypt1 | 1:4.5.2+20251210-1
@@ -1077,10 +1082,10 @@ libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
 libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
-libdb5.3t64 | 5.3.28+dfsg2-11+b1
+libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 liberror-perl | 0.17031-1
-libexpat1 | 2.9.0-1
+libexpat1 | 2.10.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
 libgcc-12-dev | 12.5.0-11
@@ -1129,9 +1134,9 @@ libpam-modules | 1.7.0-8
 libpam-modules-bin | 1.7.0-8
 libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
-libpcre2-8-0 | 10.48-3.1
+libpcre2-8-0 | 10.49-1
 libperl5.42 | 5.42.3-1
-libproc2-1 | 2:4.0.7-1
+libproc2-1 | 2:4.0.7-1.1
 libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.8-1
 libpython3.14-minimal | 3.14.10-1
@@ -1144,11 +1149,11 @@ libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b2
 libselinux1 | 3.11-2.1+b1
 libsemanage-common | 3.11-1
-libsemanage2 | 3.11-1+b1
+libsemanage2 | 3.11-1+b2
 libsepol2 | 3.11-1
 libsframe3 | 2.47.50.20261021-1
 libsmartcols1 | 2.42.4-1
-libsqlite3-0 | 3.53.4-2
+libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
 libssl3t64 | 3.6.5-1
 libstdc++-12-dev | 12.5.0-11
@@ -1186,7 +1191,7 @@ perl | 5.42.3-1
 perl-base | 5.42.3-1
 perl-modules-5.42 | 5.42.3-1
 pinentry-curses | 1.3.3-3
-procps | 2:4.0.7-1
+procps | 2:4.0.7-1.1
 python3 | 3.14.8-1
 python3-argcomplete | 3.7.0-1
 python3-colorlog | 6.12.0-1
@@ -1205,11 +1210,11 @@ sed | 4.9-3
 sqv | 1.5.0-1
 sysvinit-utils | 3.18-1
 tar | 1.35+dfsg-7
-tzdata | 2026e-1
+tzdata | 2026f-1
 util-linux | 2.42.4-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g | 1:1.3.dfsg+really1.3.2-4
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
@@ -1239,7 +1244,7 @@ ninja-build | 1.13.2-1
 patch | 2.8.1-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
 </details>
@@ -1249,7 +1254,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:START (./gcc-11/installed_packages.version) -->
 Package | Version
 --- | ---
-apt | 3.3.4
+apt | 3.3.6
 base-files | 14.2
 base-passwd | 3.6.8
 bash | 5.3-4
@@ -1260,7 +1265,7 @@ bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
 cmake | 4.4.5-1
-coreutils | 9.10-1
+coreutils | 9.12-0.3
 cpp-11 | 11.5.0-13
 curl | 8.23.0-1
 dash | 0.5.12-12
@@ -1288,14 +1293,14 @@ init-system-helpers | 1.69+nmu3
 intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
-libapt-pkg7.0 | 3.3.4
+libapt-pkg7.0 | 3.3.6
 libarchive13t64 | 3.8.10-2
 libasan6 | 11.5.0-13
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
 libattr1 | 1:2.6.0-1
 libaudit-common | 1:4.2.1-1
-libaudit1 | 1:4.2.1-1
+libaudit1 | 1:4.2.1-1+b1
 libbinutils | 2.47.50.20261021-1
 libblake3-0 | 1.8.2-1
 libblkid1 | 2.42.4-1
@@ -1310,6 +1315,7 @@ libc6 | 2.43-7
 libc6-dev | 2.43-7
 libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
+libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
 libcom-err2 | 1.47.4-1+b2
 libcrypt1 | 1:4.5.2+20251210-1
@@ -1317,10 +1323,10 @@ libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
 libcurl4-gnutls | 8.23.0-1
 libcurl4t64 | 8.23.0-1
-libdb5.3t64 | 5.3.28+dfsg2-11+b1
+libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 liberror-perl | 0.17031-1
-libexpat1 | 2.9.0-1
+libexpat1 | 2.10.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
 libgcc-11-dev | 11.5.0-13
@@ -1369,9 +1375,9 @@ libpam-modules | 1.7.0-8
 libpam-modules-bin | 1.7.0-8
 libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
-libpcre2-8-0 | 10.48-3.1
+libpcre2-8-0 | 10.49-1
 libperl5.42 | 5.42.3-1
-libproc2-1 | 2:4.0.7-1
+libproc2-1 | 2:4.0.7-1.1
 libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.8-1
 libpython3.14-minimal | 3.14.10-1
@@ -1384,11 +1390,11 @@ libsasl2-modules-db | 2.1.28+dfsg1-12
 libseccomp2 | 2.6.1-1+b2
 libselinux1 | 3.11-2.1+b1
 libsemanage-common | 3.11-1
-libsemanage2 | 3.11-1+b1
+libsemanage2 | 3.11-1+b2
 libsepol2 | 3.11-1
 libsframe3 | 2.47.50.20261021-1
 libsmartcols1 | 2.42.4-1
-libsqlite3-0 | 3.53.4-2
+libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
 libssl3t64 | 3.6.5-1
 libstdc++-11-dev | 11.5.0-13
@@ -1426,7 +1432,7 @@ perl | 5.42.3-1
 perl-base | 5.42.3-1
 perl-modules-5.42 | 5.42.3-1
 pinentry-curses | 1.3.3-3
-procps | 2:4.0.7-1
+procps | 2:4.0.7-1.1
 python3 | 3.14.8-1
 python3-argcomplete | 3.7.0-1
 python3-colorlog | 6.12.0-1
@@ -1445,11 +1451,11 @@ sed | 4.9-3
 sqv | 1.5.0-1
 sysvinit-utils | 3.18-1
 tar | 1.35+dfsg-7
-tzdata | 2026e-1
+tzdata | 2026f-1
 util-linux | 2.42.4-1
 wget | 1.25.0-3
 xz-utils | 5.8.4-1
-yq | 3.4.3-4
+yq | 4.4.5-1
 zlib1g | 1:1.3.dfsg+really1.3.2-4
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:END -->
