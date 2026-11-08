@@ -76,7 +76,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.6
-libarchive13t64 | 3.8.10-2
+libarchive13t64 | 3.8.11-1
 libasan8 | 16.2.0-4
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
@@ -99,7 +99,7 @@ libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
 libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
-libcom-err2 | 1.47.4-1+b2
+libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
@@ -196,7 +196,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.15-1
+linux-libc-dev | 7.3.3-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -321,7 +321,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.6
-libarchive13t64 | 3.8.10-2
+libarchive13t64 | 3.8.11-1
 libasan8 | 16.2.0-4
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
@@ -344,7 +344,7 @@ libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
 libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
-libcom-err2 | 1.47.4-1+b2
+libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
@@ -441,7 +441,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.15-1
+linux-libc-dev | 7.3.3-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -499,7 +499,7 @@ ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
 cmake | 4.4.5-1
 curl | 8.23.0-1
-g++-14 | 14.4.0-3
+g++-14 | 14.4.0-4
 gcovr | 8.7-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
@@ -535,8 +535,8 @@ ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
 cmake | 4.4.5-1
 coreutils | 9.12-0.3
-cpp-14 | 14.4.0-3
-cpp-14-x86-64-linux-gnu | 14.4.0-3
+cpp-14 | 14.4.0-4
+cpp-14-x86-64-linux-gnu | 14.4.0-4
 curl | 8.23.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
@@ -545,11 +545,11 @@ debianutils | 5.24
 diffutils | 1:3.12-1
 dpkg | 1.23.11
 findutils | 4.11.0-3
-g++-14 | 14.4.0-3
-g++-14-x86-64-linux-gnu | 14.4.0-3
-gcc-14 | 14.4.0-3
-gcc-14-base | 14.4.0-3
-gcc-14-x86-64-linux-gnu | 14.4.0-3
+g++-14 | 14.4.0-4
+g++-14-x86-64-linux-gnu | 14.4.0-4
+gcc-14 | 14.4.0-4
+gcc-14-base | 14.4.0-4
+gcc-14-x86-64-linux-gnu | 14.4.0-4
 gcc-16-base | 16.2.0-4
 gcovr | 8.7-1
 gh | 2.46.0-4
@@ -566,7 +566,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.6
-libarchive13t64 | 3.8.10-2
+libarchive13t64 | 3.8.11-1
 libasan8 | 16.2.0-4
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
@@ -589,7 +589,7 @@ libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
 libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
-libcom-err2 | 1.47.4-1+b2
+libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
@@ -601,7 +601,7 @@ liberror-perl | 0.17031-1
 libexpat1 | 2.10.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
-libgcc-14-dev | 14.4.0-3
+libgcc-14-dev | 14.4.0-4
 libgcc-s1 | 16.2.0-4
 libgcrypt20 | 1.12.4-2
 libgdbm-compat4t64 | 1.26-1+b2
@@ -670,7 +670,7 @@ libsmartcols1 | 2.42.4-1
 libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
 libssl3t64 | 3.6.5-1
-libstdc++-14-dev | 14.4.0-3
+libstdc++-14-dev | 14.4.0-4
 libstdc++6 | 16.2.0-4
 libsystemd0 | 262.1-1
 libtasn1-6 | 4.21.0-2+b1
@@ -686,7 +686,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.15-1
+linux-libc-dev | 7.3.3-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -744,7 +744,7 @@ ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
 cmake | 4.4.5-1
 curl | 8.23.0-1
-g++-13 | 13.5.0-3
+g++-13 | 13.5.0-4
 gcovr | 8.7-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
@@ -780,8 +780,8 @@ ca-certificates | 20260816+nmu1
 ccache | 4.14.2-1
 cmake | 4.4.5-1
 coreutils | 9.12-0.3
-cpp-13 | 13.5.0-3
-cpp-13-x86-64-linux-gnu | 13.5.0-3
+cpp-13 | 13.5.0-4
+cpp-13-x86-64-linux-gnu | 13.5.0-4
 curl | 8.23.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
@@ -790,11 +790,11 @@ debianutils | 5.24
 diffutils | 1:3.12-1
 dpkg | 1.23.11
 findutils | 4.11.0-3
-g++-13 | 13.5.0-3
-g++-13-x86-64-linux-gnu | 13.5.0-3
-gcc-13 | 13.5.0-3
-gcc-13-base | 13.5.0-3
-gcc-13-x86-64-linux-gnu | 13.5.0-3
+g++-13 | 13.5.0-4
+g++-13-x86-64-linux-gnu | 13.5.0-4
+gcc-13 | 13.5.0-4
+gcc-13-base | 13.5.0-4
+gcc-13-x86-64-linux-gnu | 13.5.0-4
 gcc-16-base | 16.2.0-4
 gcovr | 8.7-1
 gh | 2.46.0-4
@@ -811,7 +811,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.6
-libarchive13t64 | 3.8.10-2
+libarchive13t64 | 3.8.11-1
 libasan8 | 16.2.0-4
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
@@ -834,7 +834,7 @@ libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
 libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
-libcom-err2 | 1.47.4-1+b2
+libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
@@ -846,7 +846,7 @@ liberror-perl | 0.17031-1
 libexpat1 | 2.10.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
-libgcc-13-dev | 13.5.0-3
+libgcc-13-dev | 13.5.0-4
 libgcc-s1 | 16.2.0-4
 libgcrypt20 | 1.12.4-2
 libgdbm-compat4t64 | 1.26-1+b2
@@ -915,7 +915,7 @@ libsmartcols1 | 2.42.4-1
 libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
 libssl3t64 | 3.6.5-1
-libstdc++-13-dev | 13.5.0-3
+libstdc++-13-dev | 13.5.0-4
 libstdc++6 | 16.2.0-4
 libsystemd0 | 262.1-1
 libtasn1-6 | 4.21.0-2+b1
@@ -931,7 +931,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.15-1
+linux-libc-dev | 7.3.3-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -1053,7 +1053,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.6
-libarchive13t64 | 3.8.10-2
+libarchive13t64 | 3.8.11-1
 libasan8 | 16.2.0-4
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
@@ -1076,7 +1076,7 @@ libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
 libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
-libcom-err2 | 1.47.4-1+b2
+libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
@@ -1172,7 +1172,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.15-1
+linux-libc-dev | 7.3.3-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -1294,7 +1294,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.6
-libarchive13t64 | 3.8.10-2
+libarchive13t64 | 3.8.11-1
 libasan6 | 11.5.0-13
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.2.0-4
@@ -1317,7 +1317,7 @@ libc6-i386 | 2.43-7
 libcap-ng0 | 0.9.6-1+b1
 libcap2 | 1:2.78-1+b1
 libcc1-0 | 16.2.0-4
-libcom-err2 | 1.47.4-1+b2
+libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
@@ -1413,7 +1413,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.2.15-1
+linux-libc-dev | 7.3.3-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
