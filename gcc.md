@@ -738,6 +738,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <details><summary>Manually Installed Packages</summary>
 
 <!-- CONTENT:START (./gcc-13/manually_installed_packages.version) -->
+
 Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
@@ -766,6 +767,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./gcc-13/installed_packages.version) -->
+
 Package | Version
 --- | ---
 apt | 3.3.6
@@ -983,6 +985,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <details><summary>Manually Installed Packages</summary>
 
 <!-- CONTENT:START (./gcc-12/manually_installed_packages.version) -->
+
 Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
@@ -1011,6 +1014,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./gcc-12/installed_packages.version) -->
+
 Package | Version
 --- | ---
 apt | 3.3.6
@@ -1224,6 +1228,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <details><summary>Manually Installed Packages</summary>
 
 <!-- CONTENT:START (./gcc-11/manually_installed_packages.version) -->
+
 Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
@@ -1252,6 +1257,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./gcc-11/installed_packages.version) -->
+
 Package | Version
 --- | ---
 apt | 3.3.6
