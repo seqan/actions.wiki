@@ -7,7 +7,7 @@
 Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
-ccache | 4.14.2-1
+ccache | 4.14.3-1
 cmake | 4.4.5-1
 curl | 8.23.0-1
 gcovr | 8.7-1
@@ -45,7 +45,7 @@ binutils-common | 2.47.50.20261021-1
 binutils-x86-64-linux-gnu | 2.47.50.20261021-1
 bsdutils | 1:2.42.4-1
 ca-certificates | 20260816+nmu1
-ccache | 4.14.2-1
+ccache | 4.14.3-1
 cmake | 4.4.5-1
 coreutils | 9.12-0.3
 cpp | 4:16.2.0-1
