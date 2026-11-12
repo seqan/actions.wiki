@@ -173,7 +173,7 @@ libkeyutils1 | 1.6.3-6+b2
 libkrb5-3 | 1.22.1-3
 libkrb5support0 | 1.22.1-3
 libksba8 | 1.8.1-1
-libldap2 | 2.6.14+dfsg-2
+libldap2 | 2.6.14+dfsg-2+b1
 liblsan0 | 16.2.0-4
 liblz4-1 | 1.10.0-10
 liblzma5 | 5.8.4-1
@@ -183,7 +183,7 @@ libmpc3 | 1.3.1-3
 libmpfr6 | 4.2.2-3
 libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
-libnghttp2-14 | 1.70.0-1
+libnghttp2-14 | 1.71.0-1
 libnghttp3-9 | 1.17.0-1
 libngtcp2-16 | 1.24.0-1
 libngtcp2-crypto-gnutls8 | 1.24.0-1
@@ -196,7 +196,7 @@ libpam-modules-bin | 1.7.0-8
 libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
 libpcre2-8-0 | 10.49-1
-libperl5.42 | 5.42.3-1
+libperl5.44 | 5.44.0-3
 libproc2-1 | 2:4.0.7-1.1
 libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.8-1
@@ -234,7 +234,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.3.3-1
+linux-libc-dev | 7.3.4-1
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -249,9 +249,9 @@ openssl | 3.6.5-1
 openssl-provider-legacy | 3.6.5-1
 passwd | 1:4.20.3-1
 patch | 2.8.1-1
-perl | 5.42.3-1
-perl-base | 5.42.3-1
-perl-modules-5.42 | 5.42.3-1
+perl | 5.44.0-3
+perl-base | 5.44.0-3
+perl-modules-5.44 | 5.44.0-3
 pinentry-curses | 1.3.3-3
 procps | 2:4.0.7-1.1
 python3 | 3.14.8-1
