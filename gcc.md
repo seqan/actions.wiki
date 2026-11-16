@@ -9,9 +9,9 @@ Package | Version
 ca-certificates | 20260816+nmu1
 ccache | 4.14.3-1
 cmake | 4.4.5-1
-curl | 8.23.0-1
+curl | 8.23.0-2
 g++-16 | 16.2.0-4
-gcovr | 8.7-1
+gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
 gpg | 2.4.9-8
@@ -48,7 +48,7 @@ cmake | 4.4.5-1
 coreutils | 9.12-0.3
 cpp-16 | 16.2.0-4
 cpp-16-x86-64-linux-gnu | 16.2.0-4
-curl | 8.23.0-1
+curl | 8.23.0-2
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -61,7 +61,7 @@ g++-16-x86-64-linux-gnu | 16.2.0-4
 gcc-16 | 16.2.0-4
 gcc-16-base | 16.2.0-4
 gcc-16-x86-64-linux-gnu | 16.2.0-4
-gcovr | 8.7-1
+gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
 git-man | 1:2.55.0-1
@@ -103,8 +103,8 @@ libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
-libcurl4-gnutls | 8.23.0-1
-libcurl4t64 | 8.23.0-1
+libcurl4-gnutls | 8.23.0-2
+libcurl4t64 | 8.23.0-2
 libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 liberror-perl | 0.17031-1
@@ -153,7 +153,7 @@ libngtcp2-crypto-gnutls8 | 1.24.0-1
 libngtcp2-crypto-ossl0 | 1.24.0-1
 libnpth0t64 | 1.8-4
 libonig5 | 6.9.10-1+b1
-libp11-kit0 | 0.26.5-1
+libp11-kit0 | 0.26.6-2
 libpam-modules | 1.7.0-8
 libpam-modules-bin | 1.7.0-8
 libpam-runtime | 1.7.0-8
@@ -253,9 +253,9 @@ Package | Version
 ca-certificates | 20260816+nmu1
 ccache | 4.14.3-1
 cmake | 4.4.5-1
-curl | 8.23.0-1
-g++-15 | 15.3.0-5
-gcovr | 8.7-1
+curl | 8.23.0-2
+g++-15 | 15.3.0-6
+gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
 gpg | 2.4.9-8
@@ -290,9 +290,9 @@ ca-certificates | 20260816+nmu1
 ccache | 4.14.3-1
 cmake | 4.4.5-1
 coreutils | 9.12-0.3
-cpp-15 | 15.3.0-5
-cpp-15-x86-64-linux-gnu | 15.3.0-5
-curl | 8.23.0-1
+cpp-15 | 15.3.0-6
+cpp-15-x86-64-linux-gnu | 15.3.0-6
+curl | 8.23.0-2
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -300,13 +300,13 @@ debianutils | 5.24
 diffutils | 1:3.12-1
 dpkg | 1.23.11
 findutils | 4.11.0-3
-g++-15 | 15.3.0-5
-g++-15-x86-64-linux-gnu | 15.3.0-5
-gcc-15 | 15.3.0-5
-gcc-15-base | 15.3.0-5
-gcc-15-x86-64-linux-gnu | 15.3.0-5
+g++-15 | 15.3.0-6
+g++-15-x86-64-linux-gnu | 15.3.0-6
+gcc-15 | 15.3.0-6
+gcc-15-base | 15.3.0-6
+gcc-15-x86-64-linux-gnu | 15.3.0-6
 gcc-16-base | 16.2.0-4
-gcovr | 8.7-1
+gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
 git-man | 1:2.55.0-1
@@ -348,15 +348,15 @@ libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
-libcurl4-gnutls | 8.23.0-1
-libcurl4t64 | 8.23.0-1
+libcurl4-gnutls | 8.23.0-2
+libcurl4t64 | 8.23.0-2
 libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 liberror-perl | 0.17031-1
 libexpat1 | 2.10.0-1
 libffi8 | 3.8.0-2
 libfmt11 | 11.1.1+ds1-2
-libgcc-15-dev | 15.3.0-5
+libgcc-15-dev | 15.3.0-6
 libgcc-s1 | 16.2.0-4
 libgcrypt20 | 1.12.4-2
 libgdbm-compat4t64 | 1.26-1+b2
@@ -398,7 +398,7 @@ libngtcp2-crypto-gnutls8 | 1.24.0-1
 libngtcp2-crypto-ossl0 | 1.24.0-1
 libnpth0t64 | 1.8-4
 libonig5 | 6.9.10-1+b1
-libp11-kit0 | 0.26.5-1
+libp11-kit0 | 0.26.6-2
 libpam-modules | 1.7.0-8
 libpam-modules-bin | 1.7.0-8
 libpam-runtime | 1.7.0-8
@@ -425,7 +425,7 @@ libsmartcols1 | 2.42.4-1
 libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
 libssl3t64 | 3.6.5-1
-libstdc++-15-dev | 15.3.0-5
+libstdc++-15-dev | 15.3.0-6
 libstdc++6 | 16.2.0-4
 libsystemd0 | 262.1-1
 libtasn1-6 | 4.21.0-2+b1
@@ -498,9 +498,9 @@ Package | Version
 ca-certificates | 20260816+nmu1
 ccache | 4.14.3-1
 cmake | 4.4.5-1
-curl | 8.23.0-1
+curl | 8.23.0-2
 g++-14 | 14.4.0-4
-gcovr | 8.7-1
+gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
 gpg | 2.4.9-8
@@ -537,7 +537,7 @@ cmake | 4.4.5-1
 coreutils | 9.12-0.3
 cpp-14 | 14.4.0-4
 cpp-14-x86-64-linux-gnu | 14.4.0-4
-curl | 8.23.0-1
+curl | 8.23.0-2
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -551,7 +551,7 @@ gcc-14 | 14.4.0-4
 gcc-14-base | 14.4.0-4
 gcc-14-x86-64-linux-gnu | 14.4.0-4
 gcc-16-base | 16.2.0-4
-gcovr | 8.7-1
+gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
 git-man | 1:2.55.0-1
@@ -593,8 +593,8 @@ libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261021-1
 libctf0 | 2.47.50.20261021-1
-libcurl4-gnutls | 8.23.0-1
-libcurl4t64 | 8.23.0-1
+libcurl4-gnutls | 8.23.0-2
+libcurl4t64 | 8.23.0-2
 libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 liberror-perl | 0.17031-1
@@ -643,7 +643,7 @@ libngtcp2-crypto-gnutls8 | 1.24.0-1
 libngtcp2-crypto-ossl0 | 1.24.0-1
 libnpth0t64 | 1.8-4
 libonig5 | 6.9.10-1+b1
-libp11-kit0 | 0.26.5-1
+libp11-kit0 | 0.26.6-2
 libpam-modules | 1.7.0-8
 libpam-modules-bin | 1.7.0-8
 libpam-runtime | 1.7.0-8
@@ -742,6 +742,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
@@ -770,6 +771,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./gcc-13/installed_packages.version) -->
+
 
 
 
@@ -995,6 +997,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
@@ -1023,6 +1026,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./gcc-12/installed_packages.version) -->
+
 
 
 
@@ -1244,6 +1248,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816+nmu1
@@ -1272,6 +1277,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./gcc-11/installed_packages.version) -->
+
 
 
 
