@@ -6,29 +6,29 @@
 <!-- CONTENT:START (./clang-23/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260816+nmu1
+ca-certificates | 20261130
 ccache | 4.14.3-1+b1
-clang-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-clang-format-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-clang-tidy-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
+clang-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+clang-format-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+clang-tidy-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
 cmake | 4.4.5-1
-curl | 8.24.0\~rc1-1
+curl | 8.24.0\~rc3-1
 gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
-gpg | 2.4.9-8
-gpg-agent | 2.4.9-8
+gpg | 2.4.9-9
+gpg-agent | 2.4.9-9
 intel-sde* | 10.8.0
-libbz2-dev | 1.0.8-6+b2
-libc++-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libc++abi-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libc6-i386 | 2.43-7
-libclang-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libclang-rt-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libomp-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-lld-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-llvm-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-llvm-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
+libbz2-dev | 1.0.8-7
+libc++-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libc++abi-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libc6-i386 | 2.43-8
+libclang-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libclang-rt-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libomp-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+lld-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+llvm-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+llvm-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
 make | 4.4.1-3
 ninja-build | 1.13.2-1
 patch | 2.8.1-1
@@ -44,110 +44,111 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:START (./clang-23/installed_packages.version) -->
 Package | Version
 --- | ---
-apt | 3.3.6
+apt | 3.3.8
 base-files | 14.2
 base-passwd | 3.6.8
-bash | 5.3-4
+bash | 5.3-4+b1
 binutils | 2.47.50.20261120-1
 binutils-common | 2.47.50.20261120-1
 binutils-x86-64-linux-gnu | 2.47.50.20261120-1
 bsdutils | 1:2.42.4-1
-ca-certificates | 20260816+nmu1
+ca-certificates | 20261130
 ccache | 4.14.3-1+b1
-clang-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-clang-format-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-clang-tidy-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-clang-tools-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
+clang-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+clang-format-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+clang-tidy-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+clang-tools-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
 cmake | 4.4.5-1
 coreutils | 9.12-0.3
-curl | 8.24.0\~rc1-1
-dash | 0.5.12-12
+curl | 8.24.0\~rc3-1
+dash | 0.5.12-13
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
 debianutils | 5.24
 diffutils | 1:3.12-1
-dpkg | 1.23.11
+dpkg | 1.23.12
 findutils | 4.11.0-3
-gcc-16-base | 16.2.0-5
+gcc-16-base | 16.2.0-6
 gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
 git-man | 1:2.55.0-1
-gpg | 2.4.9-8
-gpg-agent | 2.4.9-8
-gpgconf | 2.4.9-8
+gpg | 2.4.9-9
+gpg-agent | 2.4.9-9
+gpgconf | 2.4.9-9
 grep | 3.12-1
 gzip | 1.14-1
 hostname | 3.25
 init-system-helpers | 1.69+nmu3
 intel-sde* | 10.8.0
 jq | 1.8.2-1
-lib32gcc-s1 | 16.2.0-5
-lib32stdc++6 | 16.2.0-5
+lib32gcc-s1 | 16.2.0-6
+lib32stdc++6 | 16.2.0-6
 libacl1 | 2.4.0-1
-libapt-pkg7.0 | 3.3.6
+libapt-pkg7.0 | 3.3.8
 libarchive13t64 | 3.8.11-1
-libasan8 | 16.2.0-5
+libasan8 | 16.2.0-6
 libassuan9 | 3.0.2-2+b2
-libatomic1 | 16.2.0-5
+libatomic1 | 16.2.0-6
 libattr1 | 1:2.6.0-1
-libaudit-common | 1:4.2.1-1
-libaudit1 | 1:4.2.1-1+b1
+libaudit-common | 1:4.2.1-1.1.2
+libaudit1 | 1:4.2.1-1.1.2
 libbinutils | 2.47.50.20261120-1
-libblake3-0 | 1.8.2-1
+libblake3-0 | 1.8.2-2
 libblkid1 | 2.42.4-1
-libbrotli1 | 1.2.0-4.1
+libbrotli1 | 1.2.1-1
 libbsd0 | 0.12.2-3
-libbz2-1.0 | 1.0.8-6+b2
-libbz2-dev | 1.0.8-6+b2
-libc++-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libc++1 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libc++abi-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libc++abi1 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libc-bin | 2.43-7
-libc-dev-bin | 2.43-7
-libc-gconv-modules-extra | 2.43-7
-libc6 | 2.43-7
-libc6-dev | 2.43-7
-libc6-i386 | 2.43-7
+libbz2-1.0 | 1.0.8-7
+libbz2-dev | 1.0.8-7
+libc++-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libc++1 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libc++abi-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libc++abi1 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libc-bin | 2.43-8
+libc-dev-bin | 2.43-8
+libc-gconv-modules-extra | 2.43-8
+libc6 | 2.43-8
+libc6-dev | 2.43-8
+libc6-i386 | 2.43-8
 libcap-ng0 | 0.9.6-1+b1
-libcap2 | 1:2.78-1+b1
-libclang-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libclang-common-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libclang-cpp23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libclang-rt-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libclang1-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
+libcap2 | 1:2.78-1+b2
+libclang-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libclang-common-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libclang-cpp23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libclang-rt-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libclang1-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
 libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261120-1
 libctf0 | 2.47.50.20261120-1
-libcurl4-gnutls | 8.24.0\~rc1-1
-libcurl4t64 | 8.24.0\~rc1-1
+libcurl4-gnutls | 8.24.0\~rc3-1
+libcurl4t64 | 8.24.0\~rc3-1
 libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
 liberror-perl | 0.17031-1
-libexpat1 | 2.10.0-1
-libffi-dev | 3.8.0-2
-libffi8 | 3.8.0-2
+libexpat1 | 2.11.0-2
+libffi-dev | 3.8.2-1
+libffi8 | 3.8.2-1
 libfmt12 | 12.2.1+ds1-1
 libgc1 | 1:8.2.12-1
-libgcc-16-dev | 16.2.0-5
-libgcc-s1 | 16.2.0-5
+libgcc-16-dev | 16.2.0-6
+libgcc-s1 | 16.2.0-6
 libgcrypt20 | 1.12.4-2
 libgdbm-compat4t64 | 1.26-1+b2
 libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b2
 libgnutls30t64 | 3.8.14-2
-libgomp1 | 16.2.0-5
+libgomp1 | 16.2.0-6
 libgpg-error0 | 1.61-5
 libgprofng0 | 2.47.50.20261120-1
 libgssapi-krb5-2 | 1.22.3-1
 libhiredis1.1.0 | 1.2.0-6+b4
 libhogweed6t64 | 3.10.2-1+b1
-libhwasan0 | 16.2.0-5
+libhwasan0 | 16.2.0-6
+libhwloc15 | 2.16.0-1
 libidn2-0 | 2.3.8-5
-libitm1 | 16.2.0-5
+libitm1 | 16.2.0-6
 libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-2
@@ -157,9 +158,10 @@ libkrb5-3 | 1.22.3-1
 libkrb5support0 | 1.22.3-1
 libksba8 | 1.8.1-1
 libldap2 | 2.6.14+dfsg-2+b1
-libllvm23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-liblsan0 | 16.2.0-5
-liblz4-1 | 1.10.0-10
+libllvm23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+liblmdb0 | 0.9.35-1
+liblsan0 | 16.2.0-6
+liblz4-1 | 1.11.1-2
 liblzma-dev | 5.8.4-1
 liblzma5 | 5.8.4-1
 libmd0 | 1.3.0-1
@@ -174,10 +176,10 @@ libngtcp2-16 | 1.24.0-1
 libngtcp2-crypto-gnutls8 | 1.24.0-1
 libngtcp2-crypto-ossl0 | 1.24.0-1
 libnpth0t64 | 1.8-4
-libobjc-16-dev | 16.2.0-5
-libobjc4 | 16.2.0-5
-libomp-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-libomp5 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
+libobjc-16-dev | 16.2.0-6
+libobjc4 | 16.2.0-6
+libomp-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+libomp5 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
 libonig5 | 6.9.10-1+b1
 libp11-kit0 | 0.26.6-2
 libpam-modules | 1.7.0-8
@@ -193,12 +195,12 @@ libpython3-stdlib | 3.14.8-1
 libpython3.14 | 3.14.10-1
 libpython3.14-minimal | 3.14.10-1
 libpython3.14-stdlib | 3.14.10-1
-libquadmath0 | 16.2.0-5
+libquadmath0 | 16.2.0-6
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-12
-libsasl2-modules-db | 2.1.28+dfsg1-12
-libseccomp2 | 2.6.1-1+b2
+libsasl2-2 | 2.1.28+dfsg1-13
+libsasl2-modules-db | 2.1.28+dfsg1-13
+libseccomp2 | 2.6.2-1
 libselinux1 | 3.11-2.1+b1
 libsemanage-common | 3.11-1
 libsemanage2 | 3.11-1+b2
@@ -207,15 +209,18 @@ libsframe3 | 2.47.50.20261120-1
 libsmartcols1 | 2.42.4-1
 libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
-libssl3t64 | 3.6.5-1
-libstdc++-16-dev | 16.2.0-5
-libstdc++6 | 16.2.0-5
-libsystemd0 | 262.1-1
+libssl3t64 | 3.6.5-2
+libstdc++-16-dev | 16.2.0-6
+libstdc++6 | 16.2.0-6
+libsystemd0 | 262.2-1
 libtasn1-6 | 4.21.0-2+b1
+libtbb12 | 2023.1.0-3
+libtbbbind-2-5 | 2023.1.0-3
+libtbbmalloc2 | 2023.1.0-3
 libtinfo6 | 6.6+20260608-2
-libtsan2 | 16.2.0-5
-libubsan1 | 16.2.0-5
-libudev1 | 262.1-1
+libtsan2 | 16.2.0-6
+libubsan1 | 16.2.0-6
+libudev1 | 262.2-1
 libunistring5 | 1.4.2-1
 libuuid1 | 2.42.4-1
 libuv1t64 | 1.53.0-1
@@ -223,17 +228,17 @@ libxml2-16 | 2.15.4+dfsg-1+b1
 libxml2-dev | 2.15.4+dfsg-1+b1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
-libyaml-0-2 | 0.2.6-1
+libyaml-0-2 | 0.2.7-1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.3.5-1
-lld-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-llvm-23 | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-llvm-23-dev | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-llvm-23-linker-tools | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-llvm-23-runtime | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
-llvm-23-tools | 1:23.1.7\~++20261120053652+f51e6963e4ed-1\~exp1\~20261120053702.104
+linux-libc-dev | 7.3.6-1
+lld-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+llvm-23 | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+llvm-23-dev | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+llvm-23-linker-tools | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+llvm-23-runtime | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
+llvm-23-tools | 1:23.1.8\~++20261201073747+07d1eed783f3-1\~exp1\~20261201193758.109
 login | 1:4.16.0-2+really2.42.4-1
 login.defs | 1:4.20.3-1
 make | 4.4.1-3
@@ -244,8 +249,8 @@ ncurses-base | 6.6+20260608-2
 ncurses-bin | 6.6+20260608-2
 netbase | 6.6
 ninja-build | 1.13.2-1
-openssl | 3.6.5-1
-openssl-provider-legacy | 3.6.5-1
+openssl | 3.6.5-2
+openssl-provider-legacy | 3.6.5-2
 passwd | 1:4.20.3-1
 patch | 2.8.1-1
 perl | 5.44.0-3
@@ -269,7 +274,7 @@ python3.14-minimal | 3.14.10-1
 readline-common | 8.3-4
 sed | 4.9-3
 sqv | 1.5.0-1
-sysvinit-utils | 3.18-1
+sysvinit-utils | 3.18-2
 tar | 1.35+dfsg-7
 tzdata | 2026f-1
 util-linux | 2.42.4-1
@@ -287,23 +292,23 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:START (./clang-22/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260816+nmu1
+ca-certificates | 20261130
 ccache | 4.14.3-1+b1
 clang-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 clang-format-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 clang-tidy-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 cmake | 4.4.5-1
-curl | 8.24.0\~rc1-1
+curl | 8.24.0\~rc3-1
 gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
-gpg | 2.4.9-8
-gpg-agent | 2.4.9-8
+gpg | 2.4.9-9
+gpg-agent | 2.4.9-9
 intel-sde* | 10.8.0
-libbz2-dev | 1.0.8-6+b2
+libbz2-dev | 1.0.8-7
 libc++-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 libc++abi-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libc6-i386 | 2.43-7
+libc6-i386 | 2.43-8
 libclang-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 libclang-rt-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 libomp-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
@@ -325,15 +330,15 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:START (./clang-22/installed_packages.version) -->
 Package | Version
 --- | ---
-apt | 3.3.6
+apt | 3.3.8
 base-files | 14.2
 base-passwd | 3.6.8
-bash | 5.3-4
+bash | 5.3-4+b1
 binutils | 2.47.50.20261120-1
 binutils-common | 2.47.50.20261120-1
 binutils-x86-64-linux-gnu | 2.47.50.20261120-1
 bsdutils | 1:2.42.4-1
-ca-certificates | 20260816+nmu1
+ca-certificates | 20261130
 ccache | 4.14.3-1+b1
 clang-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 clang-format-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
@@ -341,58 +346,58 @@ clang-tidy-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.
 clang-tools-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 cmake | 4.4.5-1
 coreutils | 9.12-0.3
-curl | 8.24.0\~rc1-1
-dash | 0.5.12-12
+curl | 8.24.0\~rc3-1
+dash | 0.5.12-13
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
 debianutils | 5.24
 diffutils | 1:3.12-1
-dpkg | 1.23.11
+dpkg | 1.23.12
 findutils | 4.11.0-3
-gcc-16-base | 16.2.0-5
+gcc-16-base | 16.2.0-6
 gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
 git-man | 1:2.55.0-1
-gpg | 2.4.9-8
-gpg-agent | 2.4.9-8
-gpgconf | 2.4.9-8
+gpg | 2.4.9-9
+gpg-agent | 2.4.9-9
+gpgconf | 2.4.9-9
 grep | 3.12-1
 gzip | 1.14-1
 hostname | 3.25
 init-system-helpers | 1.69+nmu3
 intel-sde* | 10.8.0
 jq | 1.8.2-1
-lib32gcc-s1 | 16.2.0-5
-lib32stdc++6 | 16.2.0-5
+lib32gcc-s1 | 16.2.0-6
+lib32stdc++6 | 16.2.0-6
 libacl1 | 2.4.0-1
-libapt-pkg7.0 | 3.3.6
+libapt-pkg7.0 | 3.3.8
 libarchive13t64 | 3.8.11-1
-libasan8 | 16.2.0-5
+libasan8 | 16.2.0-6
 libassuan9 | 3.0.2-2+b2
-libatomic1 | 16.2.0-5
+libatomic1 | 16.2.0-6
 libattr1 | 1:2.6.0-1
-libaudit-common | 1:4.2.1-1
-libaudit1 | 1:4.2.1-1+b1
+libaudit-common | 1:4.2.1-1.1.2
+libaudit1 | 1:4.2.1-1.1.2
 libbinutils | 2.47.50.20261120-1
-libblake3-0 | 1.8.2-1
+libblake3-0 | 1.8.2-2
 libblkid1 | 2.42.4-1
-libbrotli1 | 1.2.0-4.1
+libbrotli1 | 1.2.1-1
 libbsd0 | 0.12.2-3
-libbz2-1.0 | 1.0.8-6+b2
-libbz2-dev | 1.0.8-6+b2
+libbz2-1.0 | 1.0.8-7
+libbz2-dev | 1.0.8-7
 libc++-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 libc++1 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 libc++abi-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 libc++abi1 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-libc-bin | 2.43-7
-libc-dev-bin | 2.43-7
-libc-gconv-modules-extra | 2.43-7
-libc6 | 2.43-7
-libc6-dev | 2.43-7
-libc6-i386 | 2.43-7
+libc-bin | 2.43-8
+libc-dev-bin | 2.43-8
+libc-gconv-modules-extra | 2.43-8
+libc6 | 2.43-8
+libc6-dev | 2.43-8
+libc6-i386 | 2.43-8
 libcap-ng0 | 0.9.6-1+b1
-libcap2 | 1:2.78-1+b1
+libcap2 | 1:2.78-1+b2
 libclang-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 libclang-common-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 libclang-cpp22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
@@ -402,33 +407,34 @@ libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261120-1
 libctf0 | 2.47.50.20261120-1
-libcurl4-gnutls | 8.24.0\~rc1-1
-libcurl4t64 | 8.24.0\~rc1-1
+libcurl4-gnutls | 8.24.0\~rc3-1
+libcurl4t64 | 8.24.0\~rc3-1
 libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
 liberror-perl | 0.17031-1
-libexpat1 | 2.10.0-1
-libffi-dev | 3.8.0-2
-libffi8 | 3.8.0-2
+libexpat1 | 2.11.0-2
+libffi-dev | 3.8.2-1
+libffi8 | 3.8.2-1
 libfmt12 | 12.2.1+ds1-1
 libgc1 | 1:8.2.12-1
-libgcc-16-dev | 16.2.0-5
-libgcc-s1 | 16.2.0-5
+libgcc-16-dev | 16.2.0-6
+libgcc-s1 | 16.2.0-6
 libgcrypt20 | 1.12.4-2
 libgdbm-compat4t64 | 1.26-1+b2
 libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b2
 libgnutls30t64 | 3.8.14-2
-libgomp1 | 16.2.0-5
+libgomp1 | 16.2.0-6
 libgpg-error0 | 1.61-5
 libgprofng0 | 2.47.50.20261120-1
 libgssapi-krb5-2 | 1.22.3-1
 libhiredis1.1.0 | 1.2.0-6+b4
 libhogweed6t64 | 3.10.2-1+b1
-libhwasan0 | 16.2.0-5
+libhwasan0 | 16.2.0-6
+libhwloc15 | 2.16.0-1
 libidn2-0 | 2.3.8-5
-libitm1 | 16.2.0-5
+libitm1 | 16.2.0-6
 libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-2
@@ -439,8 +445,9 @@ libkrb5support0 | 1.22.3-1
 libksba8 | 1.8.1-1
 libldap2 | 2.6.14+dfsg-2+b1
 libllvm22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
-liblsan0 | 16.2.0-5
-liblz4-1 | 1.10.0-10
+liblmdb0 | 0.9.35-1
+liblsan0 | 16.2.0-6
+liblz4-1 | 1.11.1-2
 liblzma-dev | 5.8.4-1
 liblzma5 | 5.8.4-1
 libmd0 | 1.3.0-1
@@ -455,8 +462,8 @@ libngtcp2-16 | 1.24.0-1
 libngtcp2-crypto-gnutls8 | 1.24.0-1
 libngtcp2-crypto-ossl0 | 1.24.0-1
 libnpth0t64 | 1.8-4
-libobjc-16-dev | 16.2.0-5
-libobjc4 | 16.2.0-5
+libobjc-16-dev | 16.2.0-6
+libobjc4 | 16.2.0-6
 libomp-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 libomp5 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 libonig5 | 6.9.10-1+b1
@@ -474,12 +481,12 @@ libpython3-stdlib | 3.14.8-1
 libpython3.14 | 3.14.10-1
 libpython3.14-minimal | 3.14.10-1
 libpython3.14-stdlib | 3.14.10-1
-libquadmath0 | 16.2.0-5
+libquadmath0 | 16.2.0-6
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-12
-libsasl2-modules-db | 2.1.28+dfsg1-12
-libseccomp2 | 2.6.1-1+b2
+libsasl2-2 | 2.1.28+dfsg1-13
+libsasl2-modules-db | 2.1.28+dfsg1-13
+libseccomp2 | 2.6.2-1
 libselinux1 | 3.11-2.1+b1
 libsemanage-common | 3.11-1
 libsemanage2 | 3.11-1+b2
@@ -488,15 +495,18 @@ libsframe3 | 2.47.50.20261120-1
 libsmartcols1 | 2.42.4-1
 libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
-libssl3t64 | 3.6.5-1
-libstdc++-16-dev | 16.2.0-5
-libstdc++6 | 16.2.0-5
-libsystemd0 | 262.1-1
+libssl3t64 | 3.6.5-2
+libstdc++-16-dev | 16.2.0-6
+libstdc++6 | 16.2.0-6
+libsystemd0 | 262.2-1
 libtasn1-6 | 4.21.0-2+b1
+libtbb12 | 2023.1.0-3
+libtbbbind-2-5 | 2023.1.0-3
+libtbbmalloc2 | 2023.1.0-3
 libtinfo6 | 6.6+20260608-2
-libtsan2 | 16.2.0-5
-libubsan1 | 16.2.0-5
-libudev1 | 262.1-1
+libtsan2 | 16.2.0-6
+libubsan1 | 16.2.0-6
+libudev1 | 262.2-1
 libunistring5 | 1.4.2-1
 libuuid1 | 2.42.4-1
 libuv1t64 | 1.53.0-1
@@ -504,11 +514,11 @@ libxml2-16 | 2.15.4+dfsg-1+b1
 libxml2-dev | 2.15.4+dfsg-1+b1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
-libyaml-0-2 | 0.2.6-1
+libyaml-0-2 | 0.2.7-1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.3.5-1
+linux-libc-dev | 7.3.6-1
 lld-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 llvm-22 | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
 llvm-22-dev | 1:22.1.8\~++20260803050303+ca7933e47d3a-1\~exp1\~20260803170314.92
@@ -525,8 +535,8 @@ ncurses-base | 6.6+20260608-2
 ncurses-bin | 6.6+20260608-2
 netbase | 6.6
 ninja-build | 1.13.2-1
-openssl | 3.6.5-1
-openssl-provider-legacy | 3.6.5-1
+openssl | 3.6.5-2
+openssl-provider-legacy | 3.6.5-2
 passwd | 1:4.20.3-1
 patch | 2.8.1-1
 perl | 5.44.0-3
@@ -550,7 +560,7 @@ python3.14-minimal | 3.14.10-1
 readline-common | 8.3-4
 sed | 4.9-3
 sqv | 1.5.0-1
-sysvinit-utils | 3.18-1
+sysvinit-utils | 3.18-2
 tar | 1.35+dfsg-7
 tzdata | 2026f-1
 util-linux | 2.42.4-1
@@ -568,23 +578,23 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:START (./clang-21/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260816+nmu1
+ca-certificates | 20261130
 ccache | 4.14.3-1+b1
 clang-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 clang-format-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 clang-tidy-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 cmake | 4.4.5-1
-curl | 8.24.0\~rc1-1
+curl | 8.24.0\~rc3-1
 gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
-gpg | 2.4.9-8
-gpg-agent | 2.4.9-8
+gpg | 2.4.9-9
+gpg-agent | 2.4.9-9
 intel-sde* | 10.8.0
-libbz2-dev | 1.0.8-6+b2
+libbz2-dev | 1.0.8-7
 libc++-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 libc++abi-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
-libc6-i386 | 2.43-7
+libc6-i386 | 2.43-8
 libclang-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 libclang-rt-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 libomp-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
@@ -606,15 +616,15 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <!-- CONTENT:START (./clang-21/installed_packages.version) -->
 Package | Version
 --- | ---
-apt | 3.3.6
+apt | 3.3.8
 base-files | 14.2
 base-passwd | 3.6.8
-bash | 5.3-4
+bash | 5.3-4+b1
 binutils | 2.47.50.20261120-1
 binutils-common | 2.47.50.20261120-1
 binutils-x86-64-linux-gnu | 2.47.50.20261120-1
 bsdutils | 1:2.42.4-1
-ca-certificates | 20260816+nmu1
+ca-certificates | 20261130
 ccache | 4.14.3-1+b1
 clang-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 clang-format-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
@@ -622,59 +632,59 @@ clang-tidy-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.
 clang-tools-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 cmake | 4.4.5-1
 coreutils | 9.12-0.3
-curl | 8.24.0\~rc1-1
-dash | 0.5.12-12
+curl | 8.24.0\~rc3-1
+dash | 0.5.12-13
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
 debianutils | 5.24
 diffutils | 1:3.12-1
-dpkg | 1.23.11
+dpkg | 1.23.12
 findutils | 4.11.0-3
-gcc-15-base | 15.3.0-6
-gcc-16-base | 16.2.0-5
+gcc-15-base | 15.3.0-7
+gcc-16-base | 16.2.0-6
 gcovr | 8.8-1
 gh | 2.46.0-4
 git | 1:2.55.0-1
 git-man | 1:2.55.0-1
-gpg | 2.4.9-8
-gpg-agent | 2.4.9-8
-gpgconf | 2.4.9-8
+gpg | 2.4.9-9
+gpg-agent | 2.4.9-9
+gpgconf | 2.4.9-9
 grep | 3.12-1
 gzip | 1.14-1
 hostname | 3.25
 init-system-helpers | 1.69+nmu3
 intel-sde* | 10.8.0
 jq | 1.8.2-1
-lib32gcc-s1 | 16.2.0-5
-lib32stdc++6 | 16.2.0-5
+lib32gcc-s1 | 16.2.0-6
+lib32stdc++6 | 16.2.0-6
 libacl1 | 2.4.0-1
-libapt-pkg7.0 | 3.3.6
+libapt-pkg7.0 | 3.3.8
 libarchive13t64 | 3.8.11-1
-libasan8 | 16.2.0-5
+libasan8 | 16.2.0-6
 libassuan9 | 3.0.2-2+b2
-libatomic1 | 16.2.0-5
+libatomic1 | 16.2.0-6
 libattr1 | 1:2.6.0-1
-libaudit-common | 1:4.2.1-1
-libaudit1 | 1:4.2.1-1+b1
+libaudit-common | 1:4.2.1-1.1.2
+libaudit1 | 1:4.2.1-1.1.2
 libbinutils | 2.47.50.20261120-1
-libblake3-0 | 1.8.2-1
+libblake3-0 | 1.8.2-2
 libblkid1 | 2.42.4-1
-libbrotli1 | 1.2.0-4.1
+libbrotli1 | 1.2.1-1
 libbsd0 | 0.12.2-3
-libbz2-1.0 | 1.0.8-6+b2
-libbz2-dev | 1.0.8-6+b2
+libbz2-1.0 | 1.0.8-7
+libbz2-dev | 1.0.8-7
 libc++-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
-libc++1 | 1:23.1.6-1
+libc++1 | 1:23.1.7-1
 libc++abi-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
-libc++abi1 | 1:23.1.6-1
-libc-bin | 2.43-7
-libc-dev-bin | 2.43-7
-libc-gconv-modules-extra | 2.43-7
-libc6 | 2.43-7
-libc6-dev | 2.43-7
-libc6-i386 | 2.43-7
+libc++abi1 | 1:23.1.7-1
+libc-bin | 2.43-8
+libc-dev-bin | 2.43-8
+libc-gconv-modules-extra | 2.43-8
+libc6 | 2.43-8
+libc6-dev | 2.43-8
+libc6-i386 | 2.43-8
 libcap-ng0 | 0.9.6-1+b1
-libcap2 | 1:2.78-1+b1
+libcap2 | 1:2.78-1+b2
 libclang-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 libclang-common-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 libclang-cpp21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
@@ -684,33 +694,34 @@ libcom-err2 | 1.47.4-1+b3
 libcrypt1 | 1:4.5.2+20251210-1
 libctf-nobfd0 | 2.47.50.20261120-1
 libctf0 | 2.47.50.20261120-1
-libcurl4-gnutls | 8.24.0\~rc1-1
-libcurl4t64 | 8.24.0\~rc1-1
+libcurl4-gnutls | 8.24.0\~rc3-1
+libcurl4t64 | 8.24.0\~rc3-1
 libdb5.3t64 | 5.3.28+dfsg2-12
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
 liberror-perl | 0.17031-1
-libexpat1 | 2.10.0-1
-libffi-dev | 3.8.0-2
-libffi8 | 3.8.0-2
+libexpat1 | 2.11.0-2
+libffi-dev | 3.8.2-1
+libffi8 | 3.8.2-1
 libfmt12 | 12.2.1+ds1-1
 libgc1 | 1:8.2.12-1
-libgcc-15-dev | 15.3.0-6
-libgcc-s1 | 16.2.0-5
+libgcc-15-dev | 15.3.0-7
+libgcc-s1 | 16.2.0-6
 libgcrypt20 | 1.12.4-2
 libgdbm-compat4t64 | 1.26-1+b2
 libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b2
 libgnutls30t64 | 3.8.14-2
-libgomp1 | 16.2.0-5
+libgomp1 | 16.2.0-6
 libgpg-error0 | 1.61-5
 libgprofng0 | 2.47.50.20261120-1
 libgssapi-krb5-2 | 1.22.3-1
 libhiredis1.1.0 | 1.2.0-6+b4
 libhogweed6t64 | 3.10.2-1+b1
-libhwasan0 | 16.2.0-5
+libhwasan0 | 16.2.0-6
+libhwloc15 | 2.16.0-1
 libidn2-0 | 2.3.8-5
-libitm1 | 16.2.0-5
+libitm1 | 16.2.0-6
 libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-2
@@ -721,8 +732,9 @@ libkrb5support0 | 1.22.3-1
 libksba8 | 1.8.1-1
 libldap2 | 2.6.14+dfsg-2+b1
 libllvm21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
-liblsan0 | 16.2.0-5
-liblz4-1 | 1.10.0-10
+liblmdb0 | 0.9.35-1
+liblsan0 | 16.2.0-6
+liblz4-1 | 1.11.1-2
 liblzma-dev | 5.8.4-1
 liblzma5 | 5.8.4-1
 libmd0 | 1.3.0-1
@@ -737,10 +749,10 @@ libngtcp2-16 | 1.24.0-1
 libngtcp2-crypto-gnutls8 | 1.24.0-1
 libngtcp2-crypto-ossl0 | 1.24.0-1
 libnpth0t64 | 1.8-4
-libobjc-15-dev | 15.3.0-6
-libobjc4 | 16.2.0-5
+libobjc-15-dev | 15.3.0-7
+libobjc4 | 16.2.0-6
 libomp-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
-libomp5 | 1:23.1.6-1
+libomp5 | 1:23.1.7-1
 libonig5 | 6.9.10-1+b1
 libp11-kit0 | 0.26.6-2
 libpam-modules | 1.7.0-8
@@ -753,17 +765,15 @@ libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-1 | 2:4.0.7-1.1
 libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.8-1
-libpython3.13 | 3.13.18-1
-libpython3.13-minimal | 3.13.18-1
-libpython3.13-stdlib | 3.13.18-1
+libpython3.14 | 3.14.10-1
 libpython3.14-minimal | 3.14.10-1
 libpython3.14-stdlib | 3.14.10-1
-libquadmath0 | 16.2.0-5
+libquadmath0 | 16.2.0-6
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1+b1
-libsasl2-2 | 2.1.28+dfsg1-12
-libsasl2-modules-db | 2.1.28+dfsg1-12
-libseccomp2 | 2.6.1-1+b2
+libsasl2-2 | 2.1.28+dfsg1-13
+libsasl2-modules-db | 2.1.28+dfsg1-13
+libseccomp2 | 2.6.2-1
 libselinux1 | 3.11-2.1+b1
 libsemanage-common | 3.11-1
 libsemanage2 | 3.11-1+b2
@@ -772,15 +782,18 @@ libsframe3 | 2.47.50.20261120-1
 libsmartcols1 | 2.42.4-1
 libsqlite3-0 | 3.54.1-2
 libssh2-1t64 | 1.11.1-6
-libssl3t64 | 3.6.5-1
-libstdc++-15-dev | 15.3.0-6
-libstdc++6 | 16.2.0-5
-libsystemd0 | 262.1-1
+libssl3t64 | 3.6.5-2
+libstdc++-15-dev | 15.3.0-7
+libstdc++6 | 16.2.0-6
+libsystemd0 | 262.2-1
 libtasn1-6 | 4.21.0-2+b1
+libtbb12 | 2023.1.0-3
+libtbbbind-2-5 | 2023.1.0-3
+libtbbmalloc2 | 2023.1.0-3
 libtinfo6 | 6.6+20260608-2
-libtsan2 | 16.2.0-5
-libubsan1 | 16.2.0-5
-libudev1 | 262.1-1
+libtsan2 | 16.2.0-6
+libubsan1 | 16.2.0-6
+libudev1 | 262.2-1
 libunistring5 | 1.4.2-1
 libuuid1 | 2.42.4-1
 libuv1t64 | 1.53.0-1
@@ -788,11 +801,11 @@ libxml2-16 | 2.15.4+dfsg-1+b1
 libxml2-dev | 2.15.4+dfsg-1+b1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
-libyaml-0-2 | 0.2.6-1
+libyaml-0-2 | 0.2.7-1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-4
-linux-libc-dev | 7.3.5-1
+linux-libc-dev | 7.3.6-1
 lld-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 llvm-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 llvm-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
@@ -809,8 +822,8 @@ ncurses-base | 6.6+20260608-2
 ncurses-bin | 6.6+20260608-2
 netbase | 6.6
 ninja-build | 1.13.2-1
-openssl | 3.6.5-1
-openssl-provider-legacy | 3.6.5-1
+openssl | 3.6.5-2
+openssl-provider-legacy | 3.6.5-2
 passwd | 1:4.20.3-1
 patch | 2.8.1-1
 perl | 5.44.0-3
@@ -834,7 +847,7 @@ python3.14-minimal | 3.14.10-1
 readline-common | 8.3-4
 sed | 4.9-3
 sqv | 1.5.0-1
-sysvinit-utils | 3.18-1
+sysvinit-utils | 3.18-2
 tar | 1.35+dfsg-7
 tzdata | 2026f-1
 util-linux | 2.42.4-1
@@ -850,6 +863,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <details><summary>Manually Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-20/manually_installed_packages.version) -->
+
 
 
 
@@ -894,6 +908,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-20/installed_packages.version) -->
+
 
 
 
@@ -1188,6 +1203,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-4
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1226,6 +1242,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-19/installed_packages.version) -->
+
 
 
 
@@ -1550,6 +1567,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1588,6 +1606,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-18/installed_packages.version) -->
+
 
 
 
@@ -1909,6 +1928,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -1947,6 +1967,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-17/installed_packages.version) -->
+
 
 
 
@@ -2266,6 +2287,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -2304,6 +2326,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-16/installed_packages.version) -->
+
 
 
 
@@ -2625,6 +2648,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 
 
 
+
 Package | Version
 --- | ---
 ca-certificates | 20260816
@@ -2663,6 +2687,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./clang-15/installed_packages.version) -->
+
 
 
 
